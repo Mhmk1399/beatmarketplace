@@ -30,7 +30,9 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts",
     ".next-qa/types/**/*.ts",
-    ".next-qa/dev/types/**/*.ts"
+    ".next-qa/dev/types/**/*.ts",
+    ".next-blog-local/types/**/*.ts",
+    ".next-blog-local/dev/types/**/*.ts"
   ],
   "exclude": ["node_modules", ".data"]
 }

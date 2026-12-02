@@ -6,7 +6,7 @@ import styles from "./PublicFooter.module.css";
 
 const groups = [
   { label: "Find your sound", links: [{ label: "All beats", href: "/marketplace" }, { label: "Producers", href: "/producers" }, { label: "Live offers", href: "/discounts" }, { label: "Browse by genre", href: "/#explore-genres" }, { label: "Browse by mood", href: "/moods" }, { label: "Browse by instrument", href: "/instruments" }, { label: "Listening demos", href: "/#listening-room" }] },
-  { label: "Make it yours", links: [{ label: "Producer Studio", href: "/#producer" }, { label: "How it works", href: "/#how-it-works" }, { label: "Licensing & downloads", href: "/#beat-questions" }, { label: "My purchases", href: "/dashboard/orders" }] },
+  { label: "Make it yours", links: [{ label: "Producer Studio", href: "/#producer" }, { label: "How it works", href: "/#how-it-works" }, { label: "Blog", href: "/blog" }, { label: "Licensing & downloads", href: "/#beat-questions" }, { label: "My purchases", href: "/dashboard/orders" }] },
   { label: "Stay connected", links: [{ label: "About us", href: "/about" }, { label: "Contact & support", href: "/contact" }, { label: "Sign in", href: "/login" }, { label: "Create an account", href: "/signup" }] },
 ];
 

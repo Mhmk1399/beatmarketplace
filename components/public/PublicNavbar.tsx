@@ -34,6 +34,7 @@ export function PublicNavbar({ overlay = false }: { overlay?: boolean }) {
             <TagIcon className="size-4" /> Live offers
           </Link>
           <Link href="/producers" className="music-nav-link" aria-current={pathname.startsWith("/producers") ? "page" : undefined}>Producers</Link>
+          <Link href="/blog" className="music-nav-link" aria-current={pathname === "/blog" || pathname.startsWith("/blog/") ? "page" : undefined}>Blog</Link>
           <Link href="/about" className="music-nav-link" aria-current={pathname === "/about" ? "page" : undefined}>About us</Link>
           <Link href="/contact" className="music-nav-link" aria-current={pathname === "/contact" ? "page" : undefined}>Contact</Link>
         </div>
